@@ -1,5 +1,7 @@
 # 🎬 Netflix Content Visualization
 
+Intern ID: CITS4108
+
 ## 📌 Project Overview
 
 This project explores the Netflix Movies and TV Shows dataset using Python. The objective is to analyze Netflix's content library, discover trends, and generate meaningful business insights through data visualization.
